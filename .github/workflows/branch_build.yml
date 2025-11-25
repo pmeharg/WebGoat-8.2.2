@@ -1,5 +1,7 @@
 name: "Branch build"
+
 on:
+  workflow_dispatch:
   push:
     branches-ignore:
       - main
